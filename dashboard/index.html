@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SDG 4: Who finishes primary school, and can they read?</title>
+<meta name="description" content="Primary school completion and reading at age ten by country, with World Bank data.">
+<meta name="theme-color" content="#0e0b16">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="goal.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<header class="wrap">
+  <h1 style="max-width:22ch">Who finishes primary school, and can they read?</h1>
+  <p class="finding">In Sub-Saharan Africa, <b>about 69 of every 100 children complete primary school</b>, up from 53 in 2000. But in 2019, an estimated 86 of every 100 ten-year-olds there could not read a short, simple text.</p>
+  <p class="goal">Sustainable Development Goal 4, Quality Education. By Clarence Karanja.</p>
+  <noscript><p class="note">The charts need JavaScript. The same figures are in the results folder of this project.</p></noscript>
+</header>
+
+<section class="wrap" aria-labelledby="h-guess">
+  <div class="panel guess">
+    <div>
+      <h2 id="h-guess">Guess first</h2>
+      <p class="ask"><label for="guess">Picture a class of 30 ten-year-olds in Kenya in 2023. How many could read and understand a short, simple text?</label></p>
+      <input type="range" id="guess" min="0" max="30" step="1" value="20">
+      <div class="field"><output id="guess-out" for="guess">20 of 30</output><button type="button" class="main" id="check">Check my guess</button></div>
+    </div>
+    <div>
+      <div class="marks" id="plot"></div>
+      <p class="answer" id="answer" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-lines">
+  <h2 id="h-lines">Girls and boys</h2>
+  <p class="lead">In Sub-Saharan Africa, girls were 9.8 points behind boys in 2000. In 2025 the difference was 1.5 points.</p>
+  <div class="panel">
+    <div class="field pick"><label for="place">Place</label><select id="place"></select></div>
+    <p class="says" id="says" aria-live="polite"></p>
+    <div id="lines"></div>
+    <p class="note">The rate can go above 100% when older or younger children join the last year of primary school. For countries, each dot is a year with a figure.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-low">
+  <h2 id="h-low">Where the fewest finish</h2>
+  <p class="lead">Of 173 countries and territories with a figure for 2020 or later, 65 are below 90%.</p>
+  <div class="panel">
+    <div id="lowest"></div>
+    <p class="note">The ten lowest completion rates, with the year of each figure.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-read">
+  <h2 id="h-read">Finishing is not the same as learning</h2>
+  <p class="lead">In Sub-Saharan Africa, an estimated 86 of every 100 ten-year-olds could not read and understand a short, simple text in 2019. Worldwide it was 48.</p>
+  <div class="panel">
+    <div class="field pick"><label for="region">Region</label><select id="region"></select></div>
+    <div class="columns" id="reading"></div>
+    <p class="note">Ten-year-olds of every 100 who cannot read and understand a short text, or who are not in school. Latest figure since 2015, with its year.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-test">
+  <h2 id="h-test">Would a forecast have been right?</h2>
+  <p class="lead">No. We stood in each past year, carried the last ten years' trend forward by five years, and compared the result with what happened.</p>
+  <div class="panel">
+    <div id="test"></div>
+    <p class="note">Average miss over 1585 tests in 164 countries. Saying "no change" was closer than following the trend, so this page gives no forecast.</p>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="h-src">
+  <h2 id="h-src">Sources and limits</h2>
+  <div class="src">
+    <ul>
+      <li>World Bank, World Development Indicators: primary completion rate, all (SE.PRM.CMPT.ZS), girls (SE.PRM.CMPT.FE.ZS) and boys (SE.PRM.CMPT.MA.ZS), from the UNESCO Institute for Statistics; and learning poverty (SE.LPV.PRIM), from the World Bank and the UNESCO Institute for Statistics.</li>
+      <li id="dates"></li>
+      <li>Licence: CC BY 4.0.</li>
+    </ul>
+    <ul>
+      <li>The completion rate counts new pupils in the last year of primary school against all children of that age. It shows who reaches the last year, not who passes it.</li>
+      <li>Some countries have no recent figure. Kenya's latest completion rate is for 2016.</li>
+      <li>Some low figures are sudden falls from earlier ones, as in Kuwait, São Tomé and Príncipe and the British Virgin Islands. They may come from a change in counting, so treat them with care.</li>
+      <li>Regional figures include estimates for countries that did not report.</li>
+      <li>Reading figures come from different tests in different years, so small differences between countries mean little.</li>
+      <li>Reading figures also count children who are out of school as unable to read.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Data: UNESCO Institute for Statistics and World Bank, through the World Bank. Method, code and full tables: <a href="https://github.com/ClarenceKaranja/SDG4-Education-Access-Modeling-and-Literacy-Prediction">project repository</a>.</div></footer>
+<script src="kit.js"></script>
+<script src="data.js"></script>
+<script src="goal.js"></script>
+</body>
+</html>

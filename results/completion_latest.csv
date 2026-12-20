@@ -1,0 +1,174 @@
+code,country,year,value
+GNQ,Equatorial Guinea,2021,37.2
+BFA,Burkina Faso,2025,39.2
+NER,Niger,2024,40.8
+TCD,Chad,2025,44.5
+VGB,British Virgin Islands,2024,46.4
+BDI,Burundi,2020,47.6
+AGO,Angola,2023,47.9
+MLI,Mali,2023,48.4
+KWT,Kuwait,2024,49.8
+STP,São Tomé and Principe,2025,50.6
+ETH,Ethiopia,2024,54.4
+MOZ,Mozambique,2023,57.0
+LBR,Liberia,2022,57.8
+LSO,Lesotho,2025,60.0
+SYR,Syrian Arab Republic,2024,60.1
+MDG,Madagascar,2024,60.7
+ERI,Eritrea,2022,61.3
+BEN,Benin,2022,61.6
+SEN,Senegal,2025,61.7
+PSE,West Bank and Gaza,2025,66.4
+LBN,Lebanon,2025,67.7
+FSM,"Micronesia, Fed. Sts.",2025,68.9
+MWI,Malawi,2024,70.1
+SLB,Solomon Islands,2024,70.5
+HND,Honduras,2025,70.8
+COG,"Congo, Rep.",2023,71.1
+AND,Andorra,2025,71.3
+RWA,Rwanda,2025,73.2
+MRT,Mauritania,2025,73.7
+SUR,Suriname,2021,75.2
+COD,"Congo, Dem. Rep.",2023,75.7
+PAK,Pakistan,2025,76.2
+CMR,Cameroon,2025,76.2
+MUS,Mauritius,2025,76.4
+LUX,Luxembourg,2024,76.5
+GIN,Guinea,2023,77.2
+TZA,Tanzania,2024,77.3
+IRQ,Iraq,2025,78.4
+COM,Comoros,2025,78.5
+ROU,Romania,2024,80.0
+GAB,Gabon,2021,81.7
+NIC,Nicaragua,2022,81.7
+PNG,Papua New Guinea,2024,82.1
+SLV,El Salvador,2024,82.6
+BRB,Barbados,2025,82.8
+PRI,Puerto Rico (US),2024,83.1
+UZB,Uzbekistan,2025,83.6
+GMB,"Gambia, The",2025,84.2
+MYS,Malaysia,2025,84.8
+LAO,Lao PDR,2025,85.2
+ZWE,Zimbabwe,2025,85.3
+CIV,Côte d'Ivoire,2025,85.7
+COL,Colombia,2024,85.9
+JAM,Jamaica,2025,86.0
+MNG,Mongolia,2025,86.3
+NRU,Naoero,2025,86.4
+BTN,Bhutan,2024,86.5
+BHR,Bahrain,2025,86.8
+PRY,Paraguay,2025,88.0
+TTO,Trinidad and Tobago,2025,88.6
+LIE,Liechtenstein,2021,88.9
+ECU,Ecuador,2025,89.0
+CUB,Cuba,2025,89.1
+TUR,Türkiye,2024,89.3
+GTM,Guatemala,2025,89.4
+KHM,Cambodia,2025,90.0
+MAC,"Macao SAR, China",2025,90.1
+IND,India,2025,90.3
+TUN,Tunisia,2025,90.3
+BLZ,Belize,2025,90.6
+LKA,Sri Lanka,2025,91.0
+DMA,Dominica,2025,91.1
+BOL,Bolivia,2025,91.8
+LCA,St. Lucia,2025,92.1
+DOM,Dominican Republic,2025,92.3
+KIR,Kiribati,2024,92.8
+TGO,Togo,2025,92.9
+SMR,San Marino,2025,93.1
+TLS,Timor-Leste,2023,93.2
+HTI,Haiti,2025,93.3
+NAM,Namibia,2025,93.4
+UKR,Ukraine,2025,93.5
+SWZ,Eswatini,2023,93.5
+CPV,Cabo Verde,2023,93.6
+IRL,Ireland,2022,93.7
+MDV,Maldives,2024,93.8
+ABW,Aruba,2022,93.8
+CHE,Switzerland,2024,94.0
+BGR,Bulgaria,2024,94.6
+KGZ,Kyrgyz Republic,2025,95.3
+ISR,Israel,2024,95.4
+GIB,Gibraltar,2024,95.4
+ZAF,South Africa,2024,95.6
+MKD,North Macedonia,2023,95.8
+PAN,Panama,2025,95.8
+BGD,Bangladesh,2025,95.9
+SRB,Serbia,2022,96.0
+USA,United States,2024,96.1
+PHL,Philippines,2025,96.2
+NZL,New Zealand,2024,96.4
+GRD,Grenada,2025,96.4
+SVN,Slovenia,2024,96.4
+BRN,Brunei Darussalam,2025,96.6
+TKM,Turkmenistan,2025,96.6
+OMN,Oman,2025,96.7
+AUT,Austria,2024,96.7
+DEU,Germany,2024,96.8
+CHL,Chile,2024,97.0
+JOR,Jordan,2024,97.0
+MLT,Malta,2023,97.1
+IDN,Indonesia,2025,97.1
+FIN,Finland,2024,97.2
+IRN,"Iran, Islamic Rep.",2023,97.4
+GHA,Ghana,2024,97.5
+SYC,Seychelles,2025,97.6
+MHL,Marshall Islands,2025,97.6
+WSM,Samoa,2025,97.9
+ITA,Italy,2024,97.9
+SLE,Sierra Leone,2025,98.1
+KAZ,Kazakhstan,2025,98.1
+EGY,"Egypt, Arab Rep.",2024,98.2
+SVK,Slovak Republic,2024,98.4
+QAT,Qatar,2025,98.4
+ESP,Spain,2024,98.5
+CZE,Czechia,2024,98.6
+NOR,Norway,2024,98.7
+ARE,United Arab Emirates,2023,99.2
+LVA,Latvia,2024,99.3
+ISL,Iceland,2024,99.6
+DNK,Denmark,2024,99.7
+SWE,Sweden,2024,99.8
+EST,Estonia,2024,99.9
+LTU,Lithuania,2024,100.1
+GBR,United Kingdom,2024,100.1
+BIH,Bosnia and Herzegovina,2025,100.1
+GRC,Greece,2024,100.5
+HRV,Croatia,2024,100.8
+BWA,Botswana,2022,101.5
+ARG,Argentina,2024,101.6
+SGP,Singapore,2024,101.6
+CYP,Cyprus,2024,102.2
+MEX,Mexico,2024,102.3
+KOR,"Korea, Rep.",2024,102.9
+DZA,Algeria,2025,103.0
+VEN,"Venezuela, RB",2024,103.0
+URY,Uruguay,2024,103.2
+VNM,Viet Nam,2025,103.7
+PLW,Palau,2025,103.8
+ARM,Armenia,2025,104.0
+HUN,Hungary,2024,104.1
+MDA,Moldova,2020,104.1
+AZE,Azerbaijan,2025,104.5
+SAU,Saudi Arabia,2025,105.1
+VCT,St. Vincent and the Grenadines,2025,106.1
+PRT,Portugal,2024,106.2
+MAR,Morocco,2024,106.4
+CRI,Costa Rica,2024,106.4
+CYM,Cayman Islands,2024,106.5
+MNE,Montenegro,2023,106.7
+ALB,Albania,2024,107.3
+THA,Thailand,2025,107.9
+ATG,Antigua and Barbuda,2024,108.4
+NPL,Nepal,2025,109.4
+VUT,Vanuatu,2025,109.6
+FJI,Fiji,2025,111.6
+HKG,"Hong Kong SAR, China",2025,115.7
+TUV,Tuvalu,2025,117.6
+GEO,Georgia,2025,118.9
+MCO,Monaco,2025,119.3
+PER,Peru,2024,120.7
+TON,Tonga,2025,123.9
+TCA,Turks and Caicos Islands,2025,123.9
+KNA,St. Kitts and Nevis,2023,124.3

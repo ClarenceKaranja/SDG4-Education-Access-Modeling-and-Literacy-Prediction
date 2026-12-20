@@ -1,33 +1,74 @@
+# SDG 4: Who finishes primary school, and can they read?
 
-# Education Access Modeling and Literacy Prediction (SDG 4: Quality Education)
+An interactive dashboard on who completes primary school and who can read at age ten. Part of a series with one project for each Sustainable Development Goal.
 
-## Problem Statement
-SDG 4 ensures inclusive and equitable quality education. This project models factors affecting school completion rates and predicts literacy improvements in underserved areas.
+**Finding.** In Sub-Saharan Africa, about 69 of every 100 children complete primary school, up from 53 in 2000. But in 2019, an estimated 86 of every 100 ten-year-olds there could not read a short, simple text.
 
-## Data Source & Ethics Disclaimer
-- Source: UNESCO/World Bank School Completion Rates: https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS (Download as ZIP containing CSV)
-- Ethics: Data is aggregated and public; potential biases include underrepresentation of low-income regions or informal economies. No personal data used. Limitations: Historical data may not capture recent events like crises. Ensure ethical use by addressing biases in analysis.
+![Two charts. Left: girls and boys completing primary school in Sub-Saharan Africa since 2000, with the gap nearly closed. Right: the share of ten-year-olds who cannot read a short text in Kenya, Burundi, Ethiopia, South Africa and the world.](results/completion_and_reading.png)
 
-## Methods Used
-- EDA: Pandas for cleaning, Matplotlib/Seaborn for visuals.
-- Modeling: Linear mixed-effects models (statsmodels), feature engineering, visualization with seaborn.
-Plain-language: We clean the data, explore patterns, build models to predict or analyze outcomes, and visualize results for clarity.
+## Open the dashboard
 
-## Key Findings
-- [Placeholder: Add key insights after analysis, e.g., "Poverty rates declined 10% in Asia (see figure in results/)."]
-- Plain-language summary: [Placeholder: Simple explanation for non-experts, e.g., "This shows how poverty is changing worldwide."]
+Download the project and open `dashboard/index.html` in a browser. It needs no server and no internet connection. You can:
 
-[Include alt-text for visuals: "Line chart showing trends by region, using colorblind-friendly palette."]
+- guess how many ten-year-olds in a Kenyan class can read, then check
+- compare girls and boys in any country
+- see where the fewest children finish primary school
+- see where children cannot yet read
+- see why there is no forecast
 
-## How to Reproduce
-1. Clone repo: `git clone [url]`
-2. Install deps: `pip install -r requirements.txt`
-3. Download data: Follow links in data/data_sources.md (or run src/download_data.py if available)
-4. Run notebook: `jupyter notebook notebooks/main.ipynb`
-5. Optional: Run dashboard: `streamlit run src/app.py`
+## Problem
 
-## Future Improvements
-- Integrate real-time API data for updates.
-- Add multilingual support in documentation.
-- Explore extensions like incorporating user-contributed data via PRs.
-- Enhance bias mitigation with advanced fairness libraries.
+SDG 4 promises every child a good primary education. That means finishing school and learning there. This project looks at both.
+
+## Key findings
+
+- The primary completion rate in Sub-Saharan Africa was 69% in 2025, up from 53% in 2000. The world figure was 89%.
+- The gap between girls and boys in Sub-Saharan Africa narrowed from 9.8 to 1.5 points.
+- In Kenya, 79 of every 100 ten-year-olds could not read and understand a short text in 2023, or were not in school. Kenya's completion rate was 102% in 2016, its latest figure.
+- A trend forecast missed by 8.4 points on average over five years. Assuming no change missed by 6.2. No forecast is published.
+
+## Data and ethics
+
+| Series | Code | Original source |
+|---|---|---|
+| Primary completion rate, % | `SE.PRM.CMPT.ZS` | UNESCO Institute for Statistics |
+| The same, girls | `SE.PRM.CMPT.FE.ZS` | UNESCO Institute for Statistics |
+| The same, boys | `SE.PRM.CMPT.MA.ZS` | UNESCO Institute for Statistics |
+| Learning poverty: ten-year-olds who cannot read a short text, % | `SE.LPV.PRIM` | World Bank and UNESCO Institute for Statistics |
+
+Licence: CC BY 4.0, as stated in the World Bank's record for each series. Download date, web address and checksum for each file are in [`data/sources.json`](data/sources.json).
+
+The data are national and regional figures, with no personal information. Limits to keep in mind:
+
+- The completion rate counts new pupils in the last year of primary school against all children of that age. It shows who reaches the last year, not who passes it.
+- Some countries have no recent figure. Kenya's latest completion rate is for 2016.
+- Some low figures are sudden falls from earlier ones, as in Kuwait, São Tomé and Príncipe and the British Virgin Islands. They may come from a change in counting, so treat them with care.
+- Regional figures include estimates for countries that did not report.
+- Reading figures come from different tests in different years, so small differences between countries mean little.
+- Reading figures also count children who are out of school as unable to read.
+
+## Methods
+
+1. **Recent figures.** Each country's latest completion rate, if it is for 2020 or later.
+2. **Reading.** Each country's latest learning poverty figure since 2015.
+3. **Forecast test.** For every country and year from 2005 with enough data, a straight line through the last ten years was carried forward five years and compared with the real figure and with no change.
+4. **Change of plan.** The first version of this project planned mixed-effects models and literacy predictions. The simple trend lost to no change, and too few countries have repeated reading tests, so neither is published.
+
+## Reproduce it
+
+Python 3.13.
+
+```
+pip install -r requirements.txt
+python src/build.py
+python src/check.py
+```
+
+`build.py` rebuilds every table and the dashboard data from the files in `data/raw`. `check.py` recalculates the published figures with separate code and confirms they match. To refresh the data, run `python src/download_data.py` first; newer files will change the results. [`notebooks/main.ipynb`](notebooks/main.ipynb) walks through the analysis.
+
+## Future improvements
+
+- Add completion of secondary school.
+- Add county-level results for Kenya if official open data allow it.
+
+Author: Clarence Karanja

@@ -1,0 +1,106 @@
+code,country,year,value
+IRL,Ireland,2021,2.3
+KOR,"Korea, Rep.",2019,3.2
+LTU,Lithuania,2021,3.3
+SGP,Singapore,2021,3.4
+GBR,United Kingdom,2021,3.4
+JPN,Japan,2019,3.6
+RUS,Russian Federation,2021,3.8
+HRV,Croatia,2021,3.9
+NOR,Norway,2021,4.3
+CAN,Canada,2016,4.3
+NLD,Netherlands,2021,4.5
+FIN,Finland,2021,4.8
+DNK,Denmark,2021,5.1
+SWE,Sweden,2021,5.3
+HKG,"Hong Kong SAR, China",2021,5.4
+ITA,Italy,2021,5.5
+POL,Poland,2021,5.6
+FRA,France,2021,6.6
+MAC,"Macao SAR, China",2021,7.2
+SVN,Slovenia,2021,7.2
+ESP,Spain,2021,7.3
+PRT,Portugal,2021,8.0
+LVA,Latvia,2021,8.4
+BEL,Belgium,2021,8.5
+SRB,Serbia,2021,8.8
+AUS,Australia,2021,9.1
+HUN,Hungary,2021,9.2
+USA,United States,2021,9.7
+MLT,Malta,2021,10.2
+ALB,Albania,2021,10.2
+CYP,Cyprus,2021,10.2
+KAZ,Kazakhstan,2021,10.4
+NZL,New Zealand,2021,10.9
+GEO,Georgia,2021,13.5
+CZE,Czechia,2021,14.2
+ISR,Israel,2021,14.4
+LKA,Sri Lanka,2015,14.8
+AUT,Austria,2021,15.0
+DEU,Germany,2021,15.4
+MNE,Montenegro,2021,15.8
+VNM,Viet Nam,2019,18.1
+BGR,Bulgaria,2021,18.2
+CHN,China,2016,18.2
+TUR,Türkiye,2021,18.5
+TTO,Trinidad and Tobago,2016,20.6
+QAT,Qatar,2021,21.1
+SVK,Slovak Republic,2021,22.1
+ARE,United Arab Emirates,2021,25.9
+CHL,Chile,2019,27.2
+ARM,Armenia,2019,27.2
+BHR,Bahrain,2021,30.2
+GAB,Gabon,2019,30.7
+UZB,Uzbekistan,2021,32.4
+SAU,Saudi Arabia,2021,32.4
+MKD,North Macedonia,2021,33.0
+CRI,Costa Rica,2019,34.0
+AZE,Azerbaijan,2021,37.5
+XKX,Kosovo,2021,37.9
+OMN,Oman,2021,40.6
+IRN,"Iran, Islamic Rep.",2021,41.5
+MYS,Malaysia,2019,42.0
+URY,Uruguay,2019,43.6
+PER,Peru,2019,44.4
+BRA,Brazil,2019,46.9
+MEX,Mexico,2019,47.6
+KWT,Kuwait,2016,51.1
+BGD,Bangladesh,2022,51.2
+COL,Colombia,2019,51.4
+IDN,Indonesia,2015,52.8
+BEN,Benin,2019,55.8
+IND,India,2017,56.1
+EGY,"Egypt, Arab Rep.",2021,56.1
+ARG,Argentina,2019,59.1
+MAR,Morocco,2021,59.8
+JOR,Jordan,2021,62.2
+ECU,Ecuador,2019,65.9
+SEN,Senegal,2019,68.6
+SLV,El Salvador,2019,69.1
+COG,"Congo, Rep.",2019,70.0
+CMR,Cameroon,2019,71.9
+BFA,Burkina Faso,2019,73.9
+DOM,Dominican Republic,2019,77.7
+PRY,Paraguay,2019,77.7
+PAN,Panama,2019,78.5
+GTM,Guatemala,2019,78.5
+NIC,Nicaragua,2019,78.9
+KEN,Kenya,2023,79.3
+HND,Honduras,2019,79.3
+PAK,Pakistan,2019,79.5
+CIV,Côte d'Ivoire,2019,79.9
+TGO,Togo,2019,81.7
+ZAF,South Africa,2021,82.0
+GIN,Guinea,2019,82.7
+MMR,Myanmar,2019,89.5
+KHM,Cambodia,2019,90.0
+ETH,Ethiopia,2015,90.4
+NER,Niger,2019,90.4
+PHL,Philippines,2019,90.9
+TCD,Chad,2019,94.4
+MDG,Madagascar,2019,95.2
+BDI,Burundi,2019,95.8
+COD,"Congo, Dem. Rep.",2019,96.6
+LSO,Lesotho,2016,96.9
+LAO,Lao PDR,2019,97.7
+ZMB,Zambia,2019,98.5
